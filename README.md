@@ -32,6 +32,30 @@ Coordenadas en píxeles reales de la pantalla.
 
 Cualquier programa puede dibujar: tiza lee `~/.cache/tiza/escena.json`. Así un asistente de IA (por ejemplo Claude Code) puede guiarte mientras habla contigo.
 
+## compa 🦉 — un compañero que vive en tu pantalla
+
+![compa](docs/compa.png)
+
+Un búho chiquito que camina por la parte de abajo, parpadea, mira alrededor, se sienta y se duerme. Cuando tu IA trabaja, **lo ves trabajar**: piensa, teclea en su laptop y te habla con burbujas. Los clics también pasan a través.
+
+```bash
+./compa.py servidor &
+./compa.py decir "¡Listo, ya subí el video!"
+./compa.py pensar        # burbuja de pensamiento
+./compa.py escribir      # se pone a teclear
+./compa.py saludar | dormir | libre
+```
+
+**Personalízalo** en `~/.config/tiza/compa.json` (se recarga solo):
+
+```json
+{"cuerpo": "#6b4fd8", "ojos": "#ffc45a", "accesorio": "bufanda", "color_accesorio": "#47e6d2", "tamano": 1.25}
+```
+
+Accesorios: `bufanda`, `gorro`, `lentes`, `ninguno`.
+
+**Con Claude Code**, añade *hooks* para que reaccione solo: `UserPromptSubmit` → `compa.py pensar --dura 0`, `PreToolUse` → `compa.py escribir --dura 25`, `Stop` → `compa.py decir "¡Listo!"`.
+
 ## Hoja de ruta
 - [x] Pizarra: flechas, círculos, cajas, subrayados, pasos, reflector
 - [ ] Voz: hablas por el micrófono y la IA responde mientras dibuja
