@@ -1,11 +1,11 @@
-# Tiza ✏️
+# tiza ✏️
 
 **Una capa invisible encima de tu pantalla donde una IA (o tú) dibuja para enseñarte.**
 *An invisible overlay on top of your screen where an AI (or you) draws to teach.*
 
 ![demo](docs/demo.png)
 
-Aprender viendo: en vez de leer «haz clic en el tercer botón de la izquierda», alguien te lo **señala en tu propia pantalla**, paso a paso. Tiza dibuja flechas, círculos, subrayados, pasos numerados y un reflector, con tinta de pincel animada. **Los clics pasan a través**: sigues usando tu PC normal mientras ves los dibujos.
+Aprender viendo: en vez de leer «haz clic en el tercer botón de la izquierda», alguien te lo **señala en tu propia pantalla**, paso a paso. tiza dibuja flechas, círculos, subrayados, pasos numerados y un reflector, con tinta de pincel animada. **Los clics pasan a través**: sigues usando tu PC normal mientras ves los dibujos.
 
 ## Instalar (Linux, X11)
 
@@ -30,7 +30,7 @@ python3 tiza.py borrar
 Opciones: `--dura N` (segundos, por defecto 25) · `--color oro|turquesa|coral|blanco`.
 Coordenadas en píxeles reales de la pantalla.
 
-Cualquier programa puede dibujar: Tiza lee `~/.cache/tiza/escena.json`. Así un asistente de IA (por ejemplo Claude Code) puede guiarte mientras habla contigo.
+Cualquier programa puede dibujar: tiza lee `~/.cache/tiza/escena.json`. Así un asistente de IA (por ejemplo Claude Code) puede guiarte mientras habla contigo.
 
 ## Hoja de ruta
 - [x] Pizarra: flechas, círculos, cajas, subrayados, pasos, reflector
